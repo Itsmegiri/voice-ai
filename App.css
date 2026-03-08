@@ -1,0 +1,142 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 1rem;
+}
+
+.voice-box {
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 420px;
+  text-align: left;
+}
+
+.voice-box label {
+  display: block;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.voice-box textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.voice-box textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.voice-box textarea::placeholder {
+  color: #9ca3af;
+}
+
+.voice-box textarea:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.voice-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.voice-actions select {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  flex: 1;
+  min-width: 0;
+}
+
+.voice-actions button {
+  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: #6366f1;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.voice-actions button:hover:not(:disabled) {
+  background: #4f46e5;
+}
+
+.voice-actions button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.backend-status {
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  min-width: 280px;
+  text-align: left;
+}
+
+.backend-status[data-status="checking"] {
+  background: #f0f4ff;
+  border: 1px solid #c5d4ff;
+}
+
+.backend-status[data-status="connected"] {
+  background: #f0fff4;
+  border: 1px solid #9ae6b4;
+}
+
+.backend-status[data-status="error"] {
+  background: #fff5f5;
+  border: 1px solid #feb2b2;
+}
+
+.status {
+  margin: 0;
+  font-weight: 500;
+}
+
+.status.checking { color: #4c51bf; }
+.status.connected { color: #276749; }
+.status.error { color: #c53030; }
+
+.config-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  color: #374151;
+}
+
+.hint {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #718096;
+}
